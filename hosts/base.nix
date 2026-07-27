@@ -23,7 +23,11 @@ in
 
   users.users."${opts.userName}" = {
     isNormalUser = true;
-    extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
+    extraGroups = [
+      "wheel" # Enable ‘sudo’ for the user.
+      "libvirtd"
+      "kvm"
+       ];
     packages = with pkgs; [ ];
   };
 
@@ -54,6 +58,9 @@ in
   programs.hyprlock.enable = true;
   programs.steam.enable = true;
   programs.obs-studio.enable = true;
+
+  virtualisation.libvirtd.enable = true;
+  programs.virt-manager.enable = true;
 
   programs.ssh.startAgent = true;
 

@@ -4,10 +4,14 @@ set -euo pipefail
 SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 
 
-HOST=lapis
-if [ $# -gt 1 ]; then
-    HOST=$1
+if [ $# -le 1 ]; then
+    echo "Usage: ./link_config.sh <host>"
+    echo
+    echo hosts: $(find $SCRIPT_DIR/hosts -mindepth 1 -maxdepth 1 -type d -printf "%f\n")
+    exit 0
 fi
+
+HOST=$1
 
 TARGET="$SCRIPT_DIR/hosts/$HOST/configuration.nix"
 DEST="/etc/nixos/configuration.nix"

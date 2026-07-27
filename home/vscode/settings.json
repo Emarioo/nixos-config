@@ -22,4 +22,8 @@
     "[python]": {
         "diffEditor.ignoreTrimWhitespace": true
     },
+    "git.confirmSync": false,
+    "git.enableSmartCommit": true,
+    "editor.autoIndent": "advanced",
+    "editor.wrappingIndent": "indent",
 }
