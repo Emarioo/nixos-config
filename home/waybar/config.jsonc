@@ -21,6 +21,7 @@
         "memory",
         "temperature",
         "battery",
+        "pulseaudio",
         "clock",
         "tray"
     ],
@@ -75,5 +76,21 @@
             "▰▰▰▰▱",
             "▰▰▰▰▰"
         ]
+    },
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-bluetooth": "{volume}% {icon}",
+        "format-muted": "",
+        "format-icons": {
+            "headphone": "",
+            "hands-free": "",
+            "headset": "",
+            "phone": "",
+            "portable": "",
+            "car": "",
+            "default": ["", ""]
+        },
+        "scroll-step": 1,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
     }
 }

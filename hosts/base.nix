@@ -104,6 +104,16 @@ in
     mouse.disableWhileTyping = false;
   };
 
+  fonts = {
+    enableDefaultPackages = true;
+    packages = with pkgs; [
+      nerd-fonts.jetbrains-mono
+      nerd-fonts.symbols-only
+      font-awesome # optional, if you also want Font Awesome glyphs
+    ];
+  };
+
+
   environment.systemPackages = with pkgs; [
     # essentials
     vim
