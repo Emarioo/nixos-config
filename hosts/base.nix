@@ -138,7 +138,6 @@ in
     qemu
  
     # desktop, hyprland utilities
-    kitty  # terminal
     wofi   # app launcher
     mako   # notifications
     wl-clipboard

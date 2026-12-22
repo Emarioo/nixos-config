@@ -10,6 +10,7 @@ in
   
   # environment.systemPackages = base.environment.systemPackages ++ [ discord ];
 
+  hardware.enableAllFirmware = true;
   hardware.graphics.enable = true;
   hardware.nvidia = {
     open = false;

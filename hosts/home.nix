@@ -19,7 +19,8 @@
         spotify
         ncspot
 
-        waybar
+        waybar # task/tool bar
+        kitty  # terminal
 
         # Move elsewhere?
         valgrind
@@ -28,8 +29,9 @@
 
     home.file = {
         ".config/waybar".source = config.lib.file.mkOutOfStoreSymlink "${opts.repoPath}/home/waybar";
-        ".config/hypr".source = config.lib.file.mkOutOfStoreSymlink "${opts.repoPath}/home/hypr";
-        ".config/nvim".source = config.lib.file.mkOutOfStoreSymlink "${opts.repoPath}/home/nvim";
+        ".config/hypr".source   = config.lib.file.mkOutOfStoreSymlink "${opts.repoPath}/home/hypr";
+        ".config/nvim".source   = config.lib.file.mkOutOfStoreSymlink "${opts.repoPath}/home/nvim";
+        ".config/kitty".source  = config.lib.file.mkOutOfStoreSymlink "${opts.repoPath}/home/kitty";
 
         ".config/Code/User/settings.json".source =
             config.lib.file.mkOutOfStoreSymlink 
